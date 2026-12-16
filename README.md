@@ -1,6 +1,6 @@
-# GroundSurf Forum
+# Community Forum
 
-An open community for sharing Earth science knowledge, experiences and ideas.
+Ask questions, share your work and exchange experiences. Everyone is welcome.
 
 [**Join the discussions**](https://github.com/GroundSurf/Forum/discussions) · [GroundSurf website](https://groundsurf.net) · [Community guidelines](COMMUNITY_GUIDELINES.md)
 
@@ -8,14 +8,13 @@ Whether you are a student, researcher, practising geologist, engineer or simply 
 
 ## Find a conversation
 
-- **General:** field experiences, geological interpretations and scientific questions.
+- **General:** field experiences, geological interpretations and questions.
 - **Q&A:** ask for help with a method, concept or workflow.
 - **Show and tell:** share projects, models, observations and lessons learned.
-- **Ideas:** suggest new scientific workflows or improvements to GroundSurf.
+- **Ideas:** suggest new ways of working or improvements to the tools.
 - **Announcements:** news from the maintainers.
 
 Use a descriptive title and include relevant context, such as the method, geological setting, data limitations and what you have already tried.
 
 Discussions are public. Please do not share confidential information or data without permission. Community discussions are not a substitute for professional site-specific advice.
 
-Science grows when knowledge is shared.
