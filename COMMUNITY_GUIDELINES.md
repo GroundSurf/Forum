@@ -1,6 +1,6 @@
 # Community guidelines
 
-GroundSurf Forum is a place for learning and exchanging experiences across Earth science. Beginners and experienced practitioners are equally welcome.
+This forum is a place to ask questions, learn and share experiences. Everyone is welcome, whatever their level of experience.
 
 ## Discuss with care
 
@@ -20,4 +20,4 @@ Advice shared here is for discussion and learning. It is not a substitute for qu
 
 Maintainers may remove harmful, abusive, confidential or off-topic material, close discussions or restrict participation when necessary. Use GitHub's reporting tools for abusive content. If you disagree with a moderation decision, raise it respectfully without reposting removed sensitive content.
 
-The purpose of moderation is to preserve a welcoming, useful scientific space.
+The aim is to keep the forum welcoming and useful for everyone.
